@@ -44,10 +44,9 @@ Tiny Labels is an independent app, not affiliated with Fichero or any other bran
 
 ## Printers
 
-- **Tested:** Fichero D11s, sold by Action.
-- **Should work, not tested:** AiYin D11s: the printer the Fichero is made from. It takes the same commands.
-- **May work, not tested:** Other brands that call their printer D11s and use the AiYin app.
-- **Do not work:** Niimbot D11, D11S and D110. Phomemo D30. Marklife P12. Lidl DP-L13. They look alike, but take other commands.
+- **Works, tested:** Fichero D11s, sold by Action.
+- **Should work, not tested:** AiYin D11s: the printer the Fichero is made from. Other brands that call their printer D11s and use the AiYin app, such as Rhebar, may work too.
+- **Possible, but not in the app yet:** Lidl Silvercrest or Tronic DP-L13, Marklife P12 and P15, Pristar P15, Phomemo D30, Niimbot D11 and D110, Nelko P21, Katasymbol E10, E11 and E12. Open source software already prints on these, so support can be added. Tell us which one you have.
 - **Not sure?** Look at the name of your printer in Bluetooth. Tiny Labels finds names that start with FICHERO or D11s_. Tell us if yours works.
 
 ## Help
