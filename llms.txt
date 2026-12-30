@@ -27,7 +27,7 @@ Tiny Labels is an independent app, not affiliated with Fichero or any other bran
 
 ## What the app does: Special labels
 
-- **Cable labels:** A flag with the same text on both sides, or a wrap that repeats the text around the cable. Print one first to see if it fits your cable.
+- **Cable labels:** A flag with the same text on both sides, or a wrap that repeats the text around the cable.
 - **Long labels:** Spread one design over up to six labels in length and stick them end to end.
 
 ## What the app does: Print
