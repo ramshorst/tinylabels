@@ -1,0 +1,75 @@
+# Tiny Labels
+
+> An app for iPhone and iPad that writes, draws and prints small labels. Type or dictate labels, add icons, frames, photos and QR codes, make cable labels and long labels. Works with the Fichero D11s.
+
+Tiny Labels is made for this small Bluetooth label printer and its 14 × 30 mm labels. The same printer is also sold under another name.
+Tiny Labels is an independent app, not affiliated with Fichero or any other brand named here.
+
+## What the app does: Make a label
+
+- **Type:** A title, a subtitle and a small line above it.
+- **Dictate:** Say “one label for paprika and two for black sesame”. Each label gets its text, a picture and the right number of copies. Spell a difficult name and the app takes it letter by letter. Works on your device, with Apple Intelligence.
+- **Siri and Shortcuts:** Say “Make a label with Tiny Labels”. The label opens in the app; nothing prints before you have seen it.
+- **Share from another app:** Select text or pick an image, tap Share, then Tiny Labels.
+
+## What the app does: Design
+
+- **Icons and emoji:** 1,600 black icons you can search by word, and every emoji in black and white.
+- **Frames and backgrounds:** 18 frames, from a plain line to a mug, a whale and a rainbow. Backgrounds with stripes, dots, grain or checks.
+- **Photos:** A photo from your library or the camera becomes black dots. Crop it, and set contrast and brightness.
+- **Typefaces and text size:** 14 typefaces for the title. Let the text fill the label, or give all new labels the same text size in millimetres.
+- **Ideas:** The app suggests pictures and frames that go with your words.
+
+## What the app does: QR codes
+
+- **Kinds:** Link, Wi-Fi, contact, phone call, text message, e-mail, WhatsApp, place and date.
+- **Made to be scanned:** If a code would become too fine for a phone to read, the app says so and does not print it.
+
+## What the app does: Special labels
+
+- **Cable labels:** A flag with the same text on both sides, or a wrap that repeats the text around the cable. Print one first to see if it fits your cable.
+- **Long labels:** Spread one design over up to six labels in length and stick them end to end.
+
+## What the app does: Print
+
+- **Real size:** You see each label at its real size. Pull the strip up to print everything on it.
+- **Copies and reprints:** Up to 50 copies of a label. Printed labels stay in the list, ready to print again.
+- **Several printers:** Add more than one printer, give each a name and choose which one prints.
+- **Paper colour:** Choose white, pink, yellow or blue for each printer, and the preview takes that colour. The print itself is always black.
+
+## What the app does: Good to know
+
+- **Devices and languages:** iPhone and iPad with iOS 26 or iPadOS 26. English, French and Dutch.
+- **Private:** No account, no ads, no analytics. Labels, photos and voice stay on your device.
+
+## Printers
+
+- **Tested:** Fichero D11s, sold by Action.
+- **Should work, not tested:** AiYin D11s: the printer the Fichero is made from. It takes the same commands.
+- **May work, not tested:** Other brands that call their printer D11s and use the AiYin app.
+- **Do not work:** Niimbot D11, D11S and D110. Phomemo D30. Marklife P12. Lidl DP-L13. They look alike, but take other commands.
+- **Not sure?** Look at the name of your printer in Bluetooth. Tiny Labels finds names that start with FICHERO or D11s_. Tell us if yours works.
+
+## Help
+
+- **Which printer do I need?** The Fichero D11s, with labels of 14 × 30 mm. It is the only one we tested. The others are listed under Printers.
+- **The app does not find my printer.** Switch the printer on and keep it close to your iPhone. Close other apps that use it. In iOS Settings › Apps › Tiny Labels, check that Bluetooth is allowed.
+- **There is no Dictate button, or it does not work.** Dictation needs a device that supports Apple Intelligence, turned on in iOS Settings. You can always type your labels.
+- **Which iPhone or iPad do I need?** One with iOS 26 or iPadOS 26, or later.
+- **How do I change the language?** iOS Settings › Apps › Tiny Labels › Language. The app speaks English, French and Dutch.
+
+## Privacy
+
+- **What stays on your device:** Your labels, your photos and your voice. The app has no account, no ads and no analytics, and sends nothing to us or to anyone else.
+- **What the app asks for:** The microphone, for dictation. The camera, for labels with a photo. Bluetooth, for the printer. You can refuse each of them and still use the rest of the app.
+- **Dictation:** Your speech becomes text on your device, with Apple’s own models. iOS may download the speech model from Apple once.
+- **Contacts and photos:** You choose one contact or one photo at a time. The app sees only what you choose.
+- **Deleting:** Delete the app and everything it kept on your device is gone.
+- **This website:** It uses no cookies and no analytics. It is hosted by GitHub, which may log IP addresses for security.
+
+## Links
+
+- English: https://tinylabels.toon.vanramshor.st/
+- Français: https://tinylabels.toon.vanramshor.st/fr/
+- Nederlands: https://tinylabels.toon.vanramshor.st/nl/
+- Contact: developer@vanramshor.st
